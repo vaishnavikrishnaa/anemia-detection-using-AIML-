@@ -17,3 +17,7 @@ heatmaps/
 
 # misc
 .env
+
+backend/archive.zip
+*.zip
+data/
